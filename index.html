@@ -1,0 +1,835 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <meta name="description" content="Nostra - Modern fashion collections, new arrivals and exclusive offers.">
+
+    <title>Nostra </title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap"
+        rel="stylesheet">
+
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- OFFER BAR -->
+
+    <div class="offer-bar" id="offerBar">
+        <p>
+            Sign up today and get
+            <strong>20% OFF</strong>
+            on your first order.
+        </p>
+
+        <button id="offer-close" aria-label="Close offer">
+            <i class="fa-solid fa-xmark"></i>
+        </button>
+    </div>
+
+
+    <!-- NAVBAR -->
+
+    <header class="navbar">
+
+        <a href="index.html" class="logo">
+            Nostra
+        </a>
+
+        <nav class="navbar-links" aria-label="Main navigation">
+
+            <a href="index.html">Home</a>
+
+            <a href="index.html#new-arrival">
+                New Arrival
+            </a>
+
+            <a href="index.html#most-wanted">
+                Most Wanted
+            </a>
+
+            <a href="collections.html">
+                Collections
+            </a>
+
+            <a href="contact.html">
+                Contact
+            </a>
+
+        </nav>
+
+        <button class="navbar-menu-toggle" id="side-navbar-activate" aria-label="Open menu" aria-controls="sideNavbar"
+            aria-expanded="false">
+
+            <i class="fa-solid fa-bars"></i>
+
+        </button>
+
+    </header>
+
+
+    <!-- MOBILE NAVIGATION -->
+
+    <div class="nav-overlay" id="navOverlay"></div>
+
+    <aside class="side-navbar" id="sideNavbar">
+
+        <div class="side-navbar-header">
+
+            <a href="index.html" class="logo">
+                Nostra
+            </a>
+
+            <button id="side-navbar-close" aria-label="Close menu">
+
+                <i class="fa-solid fa-xmark"></i>
+
+            </button>
+
+        </div>
+
+        <nav class="side-navbar-links">
+
+            <a href="index.html">
+                <i class="fa-solid fa-house"></i>
+                Home
+            </a>
+
+            <a href="index.html#new-arrival">
+                <i class="fa-solid fa-star"></i>
+                New Arrival
+            </a>
+
+            <a href="index.html#most-wanted">
+                <i class="fa-solid fa-fire"></i>
+                Most Wanted
+            </a>
+
+            <a href="collections.html">
+                <i class="fa-solid fa-shirt"></i>
+                Collections
+            </a>
+
+            <a href="contact.html">
+                <i class="fa-solid fa-envelope"></i>
+                Contact
+            </a>
+
+        </nav>
+
+    </aside>
+
+
+    <!-- HERO SLIDER -->
+
+    <main>
+
+        <section class="hero">
+
+            <div class="slider-image-container">
+
+                <div class="slide">
+
+                    <img src="./image/slider/photo1.avif" alt="Latest fashion collection">
+
+                    <div class="slide-content">
+
+                        <span>NEW COLLECTION</span>
+
+                        <h1>
+                            Discover Your
+                            <br>
+                            Perfect Style
+                        </h1>
+
+                        <p>
+                            Premium fashion designed
+                            for modern lifestyles.
+                        </p>
+
+                        <a href="collections.html" class="primary-btn">
+                            Shop Now
+                            <i class="fa-solid fa-arrow-right"></i>
+                        </a>
+
+                    </div>
+
+                </div>
+
+
+                <div class="slide">
+
+                    <img src="image/slider/slider-one.jpg" alt="Modern fashion collection">
+
+                    <div class="slide-content">
+
+                        <span>LIMITED EDITION</span>
+
+                        <h1>
+                            Style That
+                            <br>
+                            Speaks For You
+                        </h1>
+
+                        <p>
+                            Explore our newest arrivals.
+                        </p>
+
+                        <a href="collections.html" class="primary-btn">
+                            Explore
+                            <i class="fa-solid fa-arrow-right"></i>
+                        </a>
+
+                    </div>
+
+                </div>
+
+
+                <div class="slide">
+
+                    <img src="image/slider/photo3.jpg" alt="Fashion sale collection">
+
+                    <div class="slide-content">
+
+                        <span>SPECIAL OFFER</span>
+
+                        <h1>
+                            Upgrade Your
+                            <br>
+                            Wardrobe
+                        </h1>
+
+                        <p>
+                            Get exclusive deals today.
+                        </p>
+
+                        <a href="collections.html" class="primary-btn">
+                            View Collection
+                            <i class="fa-solid fa-arrow-right"></i>
+                        </a>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+
+            <button class="slider-button slider-left" id="slider-left-activate" aria-label="Previous slide">
+
+                <i class="fa-solid fa-chevron-left"></i>
+
+            </button>
+
+
+            <button class="slider-button slider-right" id="slider-right-activate" aria-label="Next slide">
+
+                <i class="fa-solid fa-chevron-right"></i>
+
+            </button>
+
+
+            <div class="slider-dots" id="sliderDots">
+
+                <button class="active" aria-label="Slide 1"></button>
+                <button aria-label="Slide 2"></button>
+                <button aria-label="Slide 3"></button>
+
+            </div>
+
+        </section>
+
+
+        <!-- BRANDS -->
+
+        <section class="container brands-section">
+
+            <div class="section-heading">
+
+                <span>OUR BRANDS</span>
+
+                <h2>
+                    Trusted by fashion lovers
+                </h2>
+
+            </div>
+
+            <div class="brands">
+
+                <div class="brand-item">
+                    <i class="fa-brands fa-shoelace"></i>
+                    <span>Nike</span>
+                </div>
+
+                <div class="brand-item">
+                    <i class="fa-solid fa-shirt"></i>
+                    <span>Adidas</span>
+                </div>
+
+                <div class="brand-item">
+                    <i class="fa-solid fa-crown"></i>
+                    <span>Levi's</span>
+                </div>
+
+                <div class="brand-item">
+                    <i class="fa-solid fa-gem"></i>
+                    <span>H&M</span>
+                </div>
+
+                <div class="brand-item">
+                    <i class="fa-solid fa-star"></i>
+                    <span>Zara</span>
+                </div>
+
+                <div class="brand-item">
+                    <i class="fa-solid fa-bag-shopping"></i>
+                    <span>Vogue</span>
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- SERVICES -->
+
+        <section class="container services-section">
+
+            <div class="services-heading">
+
+                <div>
+                    <span>WHY NOSTRA?</span>
+
+                    <h2>
+                        Everything you need.
+                    </h2>
+                </div>
+
+                <p>
+                    We provide a simple and premium
+                    shopping experience.
+                </p>
+
+            </div>
+
+
+            <div class="services-grid">
+
+                <article class="service-card">
+
+                    <i class="fa-solid fa-truck-fast"></i>
+
+                    <h3>
+                        Free Shipping
+                    </h3>
+
+                    <p>
+                        Free delivery on orders
+                        above ₹999.
+                    </p>
+
+                </article>
+
+
+                <article class="service-card">
+
+                    <i class="fa-solid fa-shield-halved"></i>
+
+                    <h3>
+                        Secure Payment
+                    </h3>
+
+                    <p>
+                        Your payment information
+                        is always protected.
+                    </p>
+
+                </article>
+
+
+                <article class="service-card">
+
+                    <i class="fa-solid fa-rotate-left"></i>
+
+                    <h3>
+                        Easy Returns
+                    </h3>
+
+                    <p>
+                        Simple and hassle-free
+                        returns.
+                    </p>
+
+                </article>
+
+
+                <article class="service-card">
+
+                    <i class="fa-solid fa-headset"></i>
+
+                    <h3>
+                        24/7 Support
+                    </h3>
+
+                    <p>
+                        Our support team is always
+                        ready to help.
+                    </p>
+
+                </article>
+
+            </div>
+
+        </section>
+
+
+        <!-- NEW ARRIVAL -->
+
+        <section class="container product-section-home" id="new-arrival">
+
+            <div class="section-title-row">
+
+                <div>
+                    <span>FRESH PICKS</span>
+
+                    <h2>
+                        New Arrivals
+                    </h2>
+                </div>
+
+                <a href="collections.html">
+                    View all
+                    <i class="fa-solid fa-arrow-right"></i>
+                </a>
+
+            </div>
+
+
+            <div class="new-arrival">
+
+                <article class="arrival-card">
+
+                    <img src="image/photos/summer1.avif" alt="New arrival fashion">
+
+                    <div class="arrival-overlay"></div>
+
+                    <div class="arrival-content">
+
+                        <span>NEW</span>
+
+                        <h3>
+                            Summer Essentials
+                        </h3>
+
+                        <a href="collections.html">
+                            Shop now
+                        </a>
+
+                    </div>
+
+                </article>
+
+
+                <article class="arrival-card">
+
+                    <img src="image/photos/everyday.avif" alt="New fashion collection">
+
+                    <div class="arrival-overlay"></div>
+
+                    <div class="arrival-content">
+
+                        <span>NEW</span>
+
+                        <h3>
+                            Everyday Style
+                        </h3>
+
+                        <a href="collections.html">
+                            Shop now
+                        </a>
+
+                    </div>
+
+                </article>
+
+
+                <article class="arrival-card">
+
+                    <img src="image/photos/premium.avif" alt="Latest fashion">
+
+                    <div class="arrival-overlay"></div>
+
+                    <div class="arrival-content">
+
+                        <span>NEW</span>
+
+                        <h3>
+                            Premium Looks
+                        </h3>
+
+                        <a href="collections.html">
+                            Shop now
+                        </a>
+
+                    </div>
+
+                </article>
+
+
+                <article class="arrival-card">
+
+                    <img src="image/photos/urban.avif" alt="Fashion outfit">
+
+                    <div class="arrival-overlay"></div>
+
+                    <div class="arrival-content">
+
+                        <span>NEW</span>
+
+                        <h3>
+                            Urban Collection
+                        </h3>
+
+                        <a href="collections.html">
+                            Shop now
+                        </a>
+
+                    </div>
+
+                </article>
+
+            </div>
+
+        </section>
+
+
+        <!-- MOST WANTED -->
+
+        <section class="container product-section-home" id="most-wanted">
+
+            <div class="section-title-row">
+
+                <div>
+                    <span>TRENDING NOW</span>
+
+                    <h2>
+                        Most Wanted
+                    </h2>
+                </div>
+
+                <a href="collections.html">
+                    View all
+                    <i class="fa-solid fa-arrow-right"></i>
+                </a>
+
+            </div>
+
+
+            <div class="most-wanted">
+
+                <article class="wanted-card">
+
+                    <div class="product-image">
+
+                        <span class="sale-badge">
+                            SALE
+                        </span>
+
+                        <img src="image/others/photo-1642764873654-9eef0467b342.avif" alt="Classic fashion shirt">
+
+                        <button class="like-button" aria-label="Add to wishlist">
+
+                            <i class="fa-regular fa-heart"></i>
+
+                        </button>
+
+                    </div>
+
+                    <div class="product-info">
+
+                        <h3>
+                            Classic Shirt
+                        </h3>
+
+                        <div class="price">
+                            ₹899
+                        </div>
+
+                    </div>
+
+                </article>
+
+
+                <article class="wanted-card">
+
+                    <div class="product-image">
+
+                        <span class="sale-badge">
+                            SALE
+                        </span>
+
+                        <img src="image/others/casual.avif" alt="Casual fashion">
+
+                        <button class="like-button" aria-label="Add to wishlist">
+
+                            <i class="fa-regular fa-heart"></i>
+
+                        </button>
+
+                    </div>
+
+                    <div class="product-info">
+
+                        <h3>
+                            Casual Wear
+                        </h3>
+
+                        <div class="price">
+                            ₹1,099
+                        </div>
+
+                    </div>
+
+                </article>
+
+
+                <article class="wanted-card">
+
+                    <div class="product-image">
+
+                        <span class="sale-badge">
+                            SALE
+                        </span>
+
+                        <img src="image/others/modern.avif" alt="Modern fashion outfit">
+
+                        <button class="like-button" aria-label="Add to wishlist">
+
+                            <i class="fa-regular fa-heart"></i>
+
+                        </button>
+
+                    </div>
+
+                    <div class="product-info">
+
+                        <h3>
+                            Modern Fit
+                        </h3>
+
+                        <div class="price">
+                            ₹1,299
+                        </div>
+
+                    </div>
+
+                </article>
+
+
+                <article class="wanted-card">
+
+                    <div class="product-image">
+
+                        <span class="sale-badge">
+                            SALE
+                        </span>
+
+                        <img src="image/others/premium.avif" alt="Premium clothing">
+
+                        <button class="like-button" aria-label="Add to wishlist">
+
+                            <i class="fa-regular fa-heart"></i>
+
+                        </button>
+
+                    </div>
+
+                    <div class="product-info">
+
+                        <h3>
+                            Premium Wear
+                        </h3>
+
+                        <div class="price">
+                            ₹1,499
+                        </div>
+
+                    </div>
+
+                </article>
+
+            </div>
+
+        </section>
+
+
+        <!-- OFFER -->
+
+        <section class="limited-offer">
+
+            <div class="offer-image">
+
+                <img src="image/slider/limited.avif" alt="Limited fashion offer">
+
+            </div>
+
+            <div class="limited-offer-text">
+
+                <span>LIMITED TIME OFFER</span>
+
+                <h2>
+                    Up to 50% Off
+                </h2>
+
+                <p>
+                    Upgrade your wardrobe with
+                    our exclusive collection.
+                </p>
+
+                <a href="collections.html" class="offer-button">
+                    Shop Sale
+                    <i class="fa-solid fa-arrow-right"></i>
+                </a>
+
+            </div>
+
+        </section>
+
+
+        <!-- NEWSLETTER -->
+
+        <section class="container newsletter">
+
+            <span>STAY UPDATED</span>
+
+            <h2>
+                Join Our Newsletter
+            </h2>
+
+            <p>
+                Get exclusive discounts, new arrivals
+                and fashion updates directly in your inbox.
+            </p>
+
+            <form id="newsletterForm">
+
+                <input type="email" id="newsletterEmail" placeholder="Enter your email address"
+                    aria-label="Email address" required>
+
+                <button type="submit">
+                    Subscribe
+                    <i class="fa-solid fa-arrow-right"></i>
+                </button>
+
+            </form>
+
+            <p id="newsletterMessage" class="newsletter-message">
+            </p>
+
+        </section>
+
+    </main>
+
+
+    <!-- FOOTER -->
+
+    <footer class="footer">
+
+        <div class="footer-container">
+
+            <div class="footer-brand">
+
+                <a href="index.html" class="footer-logo">
+                    Nostra
+                </a>
+
+                <p>
+                    Modern fashion for modern lifestyles.
+                    Discover quality clothing designed
+                    to make you feel confident.
+                </p>
+
+                <div class="social-links">
+
+                    <a href="#" aria-label="Instagram">
+                        <i class="fa-brands fa-instagram"></i>
+                    </a>
+
+                    <a href="#" aria-label="Facebook">
+                        <i class="fa-brands fa-facebook-f"></i>
+                    </a>
+
+                    <a href="#" aria-label="Twitter">
+                        <i class="fa-brands fa-x-twitter"></i>
+                    </a>
+
+                </div>
+
+            </div>
+
+
+            <div class="footer-column">
+
+                <h3>Shop</h3>
+
+                <a href="collections.html">
+                    Collections
+                </a>
+
+                <a href="index.html#new-arrival">
+                    New Arrivals
+                </a>
+
+                <a href="index.html#most-wanted">
+                    Most Wanted
+                </a>
+
+            </div>
+
+
+            <div class="footer-column">
+
+                <h3>Help</h3>
+
+                <a href="contact.html">
+                    Contact Us
+                </a>
+
+                <a href="#">
+                    Shipping
+                </a>
+
+                <a href="#">
+                    Returns
+                </a>
+
+            </div>
+
+        </div>
+
+
+        <div class="footer-bottom">
+
+            <p>
+                © David 2026. All rights reserved.
+            </p>
+
+        </div>
+
+    </footer>
+
+
+    <script src="script.js"></script>
+
+</body>
+
+</html>
